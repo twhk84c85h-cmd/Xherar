@@ -1,0 +1,18 @@
+XGERAR/
+├── public/
+│   ├── favicon.svg
+│   └── logo.svg
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
+├── index.html
+├── package.json
+├── vercel.json
+├── vite.config.js
+├── README.md
+└── DATEISTRUKTUR.txt
+
+Start: npm install
+Entwicklung: npm run dev
+Build: npm run build
