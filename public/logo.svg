@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80">
+  <rect width="320" height="80" rx="14" fill="#090909"/>
+  <path d="M22 18h13l20 28V18h13v44H55L35 34v28H22z" fill="#f04444"/>
+  <text x="78" y="55" font-family="Arial,sans-serif" font-size="43" font-weight="900" letter-spacing="-2" fill="#fff">XGERAR</text>
+</svg>
